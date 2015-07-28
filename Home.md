@@ -1,7 +1,7 @@
 # About this GitHub clone
 
 This repository is a manual clone from [Bitbucket][] just for reference and is probably *not up-to-date*.
-Please visit the [Bitbucket repository](https://bitbucket.org/kazssym/bitbucket-hook-servlet) for the latest changes and issues.
+Please visit the [Bitbucket repository](https://bitbucket.org/kazssym/bitbucket-webhook-servlet) for the latest changes and issues.
 
 [Bitbucket]: <https://bitbucket.org/>
 
